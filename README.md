@@ -1,1 +1,1 @@
-# IPT-Course-Project
+# ITP-Course-Project
